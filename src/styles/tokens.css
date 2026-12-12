@@ -1,0 +1,48 @@
+/* Design tokens: one place to change color, type, spacing and motion. */
+:root {
+  color-scheme: dark;
+
+  /* Color */
+  --bg: #08090b;
+  --bg-2: #101216;
+  --surface: #15181d;
+  --surface-2: #1b1f26;
+  --text: #f4f4f5;
+  --text-2: #a1a1aa;
+  --accent: #a5b4fc; /* structure: the system */
+  --ember: #ffb05c; /* motion: the request travelling through it */
+  --line: rgba(255, 255, 255, 0.08);
+  --line-2: rgba(255, 255, 255, 0.16);
+
+  /* Type */
+  --font-sans: 'Geist Variable', 'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'Geist Mono Variable', 'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: clamp(1.0625rem, 0.98rem + 0.4vw, 1.3rem);
+  --fs-h3: clamp(1.5rem, 1.2rem + 1vw, 2.25rem);
+  --fs-h2: clamp(2.25rem, 1.3rem + 3.6vw, 4.75rem);
+  --fs-hero: clamp(2.5rem, 1.05rem + 4.7vw, 5rem);
+  --fs-xl: clamp(3.25rem, 1.6rem + 7.5vw, 8.5rem);
+
+  /* Space (8px rhythm) */
+  --s-1: 0.5rem;
+  --s-2: 1rem;
+  --s-3: 1.5rem;
+  --s-4: 2rem;
+  --s-5: 3rem;
+  --s-6: 4rem;
+  --s-7: 6rem;
+  --section: clamp(5rem, 11vw, 9.5rem);
+
+  /* Layout */
+  --container: 1280px;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --gap: clamp(1rem, 2vw, 2rem);
+  --radius: 6px;
+  --nav-h: 64px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
